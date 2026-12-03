@@ -715,3 +715,10 @@ html body .software-skill-inline > p {
 html body .skills-heading {
   font-size: 30px !important;
 }
+
+/* Four projects read best as a 2 x 2 grid */
+@media (min-width: 900px) {
+  html body #projects .projects-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
