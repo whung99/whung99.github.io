@@ -184,6 +184,18 @@ const bigProjects = {
       ]
     },
     {
+      image: require("./assets/images/projSupplierIQ.png"),
+      projectName: "Supplier IQ",
+      projectDesc:
+        "AI supplier-risk platform for LVMH, 1st place at the Albert School × LVMH Hackathon (Jan 2026): real-time news analysis with Llama 3, a resilience score (rule of law, certifications, near-shoring) and certificate anomaly checks. My part: data modelling and user stories; pitched to LVMH decision-makers.",
+      footerLink: [
+        {
+          name: "View on GitHub",
+          url: "https://github.com/echen28/lvmh_hackathon"
+        }
+      ]
+    },
+    {
       image: require("./assets/images/projElderly.png"),
       projectName: "Elderly",
       projectDesc:
@@ -192,9 +204,9 @@ const bigProjects = {
     },
     {
       image: require("./assets/images/projStamp.png"),
-      projectName: "Stamp Larry",
+      projectName: "Stamp Larry (L'Étudiant)",
       projectDesc:
-        "Mobile-first Next.js PWA for a student fair: NFC/QR stand scanning, a digital passport, and a real-time lead-scoring dashboard for organisers.",
+        "Mobile-first Next.js PWA for the Salon de l'Étudiant: NFC/QR stand scanning, a digital passport, and a real-time lead-scoring dashboard for organisers.",
       footerLink: [
         {
           name: "View on GitHub",
@@ -217,10 +229,12 @@ const achievementSection = {
     {
       title: "Albert School × LVMH Hackathon, 1st place (Jan 2026)",
       subtitle:
-        "Built a working AI platform that aggregates scattered supplier data with analytics and RAG-based natural-language querying. Led data modelling and user stories, and pitched to LVMH decision-makers.",
+        "Supplier IQ, an AI supplier-risk platform: real-time news analysis with Llama 3, a resilience score and certificate anomaly checks. Led data modelling and user stories, and pitched to LVMH decision-makers.",
       image: require("./assets/images/badgeHackathonLVMH.png"),
       imageAlt: "Hackathon badge",
-      footerLink: []
+      footerLink: [
+        {name: "GitHub", url: "https://github.com/echen28/lvmh_hackathon"}
+      ]
     },
     {
       title: "{Tech: Europe} Paris AI Hackathon, 1st place (Feb 2026)",
