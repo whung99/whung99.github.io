@@ -17,8 +17,8 @@ export default function Skills() {
           <div className="skills-image-div">
             <div className="arcade-screen">
               <img
-                alt="Pixel-art CO2 emissions window with falling arrows"
-                src={require("../../assets/images/skillsCO2.jpg")}
+                alt="Pixel-art clean energy center with a green data server and AI grid monitor"
+                src={require("../../assets/images/skillsCleanEnergy.jpg")}
               />
             </div>
           </div>
