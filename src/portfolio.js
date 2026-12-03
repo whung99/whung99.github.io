@@ -1,0 +1,314 @@
+/* Change this file to get your personal Portfolio */
+
+// To change portfolio colors globally go to the  _globalColor.scss file
+
+import emoji from "react-easy-emoji";
+import splashAnimation from "./assets/lottie/splashAnimation"; // Rename to your file name for custom animation
+
+// Splash Screen
+
+const splashScreen = {
+  enabled: false, // set false to disable splash screen
+  animation: splashAnimation,
+  duration: 2000 // Set animation duration as per your animation
+};
+
+// Summary And Greeting Section
+
+const illustration = {
+  animated: true // Set to false to use static SVG
+};
+
+const greeting = {
+  username: "Vivian Hung",
+  title: "Hi, I'm Vivian",
+  subTitle: emoji(
+    "Data engineer for sustainability 🌱 I turn messy supplier and ESG data into one reliable dataset, build the pipeline and the dashboard, and explain the result to non-technical teams. Python · SQL · Azure & Databricks · LLMs / RAG. Based in Paris, working in English, French and Mandarin."
+  ),
+  resumeLink: "", // Set to a link (and add src/containers/greeting/resume.pdf) to show the resume button
+  displayGreeting: true // Set false to hide this section, defaults to true
+};
+
+// Social Media Links
+
+const socialMediaLinks = {
+  github: "https://github.com/whung99",
+  linkedin: "https://www.linkedin.com/in/weilinghung/",
+  gmail: "", // add your professional address here to show the email icon
+  display: true // Set true to display this section, defaults to false
+};
+
+// Skills Section
+
+const skillsSection = {
+  title: "What I do",
+  subTitle: "DATA ENGINEERING, ANALYTICS AND AI FOR DECARBONISATION",
+  skills: [
+    emoji(
+      "⚡ Build end-to-end data pipelines that collect, map and clean heterogeneous supplier data into one comparable dataset"
+    ),
+    emoji(
+      "⚡ Carbon accounting data (GHG Protocol Scope 1–3, CSRD/ESRS): emission factor matching, data quality rules and governance"
+    ),
+    emoji(
+      "⚡ Dashboards and automated reporting in Power BI that business teams can use on their own"
+    ),
+    emoji(
+      "⚡ AI-first prototyping: RAG, multi-agent LLM apps and AI voice agents, shipped fast in hackathons"
+    )
+  ],
+
+  /* Make Sure to include correct Font Awesome Classname to view your icon
+https://fontawesome.com/icons?d=gallery */
+
+  softwareSkills: [
+    {skillName: "Python", fontAwesomeClassname: "fab fa-python"},
+    {skillName: "SQL", fontAwesomeClassname: "fas fa-database"},
+    {skillName: "Azure", fontAwesomeClassname: "fab fa-microsoft"},
+    {skillName: "Databricks", fontAwesomeClassname: "fas fa-layer-group"},
+    {skillName: "Power BI", fontAwesomeClassname: "fas fa-chart-bar"},
+    {skillName: "GCP", fontAwesomeClassname: "fab fa-google"},
+    {skillName: "Airflow", fontAwesomeClassname: "fas fa-wind"},
+    {skillName: "LLMs / RAG", fontAwesomeClassname: "fas fa-robot"},
+    {skillName: "Git", fontAwesomeClassname: "fab fa-git-alt"},
+    {skillName: "Carbon accounting", fontAwesomeClassname: "fas fa-leaf"}
+  ],
+  display: true // Set false to hide this section, defaults to true
+};
+
+// Education Section
+
+const educationInfo = {
+  display: true, // Set false to hide this section, defaults to true
+  schools: [
+    {
+      schoolName: "Mines Paris-PSL & Albert School",
+      subHeader: "M.S. Data for Sustainability (dual degree)",
+      duration: "2025 – 2027",
+      desc: "Data engineering and AI applied to sustainability, alongside an apprenticeship at Stellantis.",
+      descBullets: [
+        "GCP data engineering (Airflow, Airbyte, Terraform)",
+        "Machine learning (TensorFlow), RAG / LLM, DevOps & CI/CD, statistics"
+      ]
+    },
+    {
+      schoolName: "ESCP Business School & CentraleSupélec",
+      subHeader: "M.S. Industry Transformation Management (dual degree)",
+      duration: "2023 – 2025",
+      desc: "Operations, supply chain and transformation management, with engineering courses at CentraleSupélec. ESCP Alumni scholarship."
+    },
+    {
+      schoolName: "National Tsing Hua University (Taiwan)",
+      subHeader:
+        "B.S. Materials Science & Engineering, minor in Industrial Engineering",
+      duration: "2018 – 2022",
+      desc: "Industrial engineering minor: operations research, quality, production systems."
+    }
+  ]
+};
+
+// Your top 3 proficient stacks/tech experience
+
+const techStack = {
+  viewSkillBars: false, //Set it to true to show Proficiency Section
+  experience: [],
+  displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
+};
+
+// Work experience section
+
+const workExperiences = {
+  display: true, //Set it to true to show workExperiences Section
+  experience: [
+    {
+      role: "Decarbonisation Engineer (Apprenticeship, Group Chassis)",
+      company: "Stellantis",
+      companylogo: require("./assets/images/monoStellantis.png"),
+      date: "Sept 2025 – Present",
+      desc: "Design and lead a global data platform on Azure and Databricks that turns supplier data reported in different formats and quality levels into one comparable dataset for business decisions.",
+      descBullets: [
+        "Collect, map and clean worldwide supplier-reported data (upstream Scope 3) with Python and SQL, and match it to emission factor reference data",
+        "Use AI/ML approaches to standardise and consolidate the data so it can be refreshed each reporting cycle",
+        "Technical contact for business teams and suppliers on data quality; work across departments to turn recurring requests into one shared dataset"
+      ]
+    },
+    {
+      role: "Sustainable Data Analyst, ESG Data Governance (Internship)",
+      company: "Saint-Gobain",
+      companylogo: require("./assets/images/monoSaintGobain.png"),
+      date: "Aug 2024 – Feb 2025",
+      desc: "Improved ESG data quality by 20% group-wide with one set of collection and validation rules for all subsidiaries.",
+      descBullets: [
+        "Diagnosed data gaps across subsidiaries and coordinated action plans with IT, Data and Purchasing",
+        "Built real-time dashboards on glass recycling flows and energy trend forecasts for the sustainability team"
+      ]
+    },
+    {
+      role: "Project Manager, Supply Chain, E-commerce & Purchasing",
+      company: "Phrozen 3D Technology",
+      companylogo: require("./assets/images/monoPhrozen.png"),
+      date: "July 2022 – June 2024",
+      desc: "Data and operations for a 3D-printing company selling in the EU, US and Asia.",
+      descBullets: [
+        "Built real-time e-commerce performance tracking in Power BI (+20% efficiency)",
+        "Built a VAT compliance tool connecting the ERP to Power BI that replaced manual checks (–8% tax overpayments)",
+        "Redesigned shipping and delivery across three regions using Lean and Six Sigma"
+      ]
+    }
+  ]
+};
+
+/* Your Open Source Section to View Your Github Pinned Projects
+To know how to get github key look at readme.md */
+
+const openSource = {
+  showGithubProfile: "true", // Set true or false to show Contact profile using Github, defaults to true
+  display: true // Set false to hide this section, defaults to true
+};
+
+// Some big projects you have worked on
+
+const bigProjects = {
+  title: "Projects",
+  subtitle: "AI AND DATA PROJECTS I HAVE BUILT",
+  projects: [
+    {
+      image: require("./assets/images/projEssAI.png"),
+      projectName: "EssAI",
+      projectDesc:
+        "Multi-agent academic research assistant (LangGraph, LangChain, ChromaDB RAG, Chainlit). Agents search arXiv and Semantic Scholar, plan, write, critique and polish a cited answer.",
+      footerLink: [
+        {name: "View on GitHub", url: "https://github.com/whung99/EssAI"}
+      ]
+    },
+    {
+      image: require("./assets/images/projStamp.png"),
+      projectName: "Stamp Larry",
+      projectDesc:
+        "Mobile-first Next.js PWA for a student fair: NFC/QR stand scanning, a digital passport, and a real-time lead-scoring dashboard for organisers.",
+      footerLink: [
+        {
+          name: "View on GitHub",
+          url: "https://github.com/whung99/app-letudiant"
+        }
+      ]
+    }
+  ],
+  display: true // Set false to hide this section, defaults to true
+};
+
+// Achievement Section
+// Include certificates, talks etc
+
+const achievementSection = {
+  title: emoji("Achievements And Certifications 🏆 "),
+  subtitle: "Hackathon wins and certifications",
+
+  achievementsCards: [
+    {
+      title: "Albert School × LVMH Hackathon, 1st place (Jan 2026)",
+      subtitle:
+        "Built a working AI platform that aggregates scattered supplier data with analytics and RAG-based natural-language querying. Led data modelling and user stories, and pitched to LVMH decision-makers.",
+      image: require("./assets/images/badgeHackathonLVMH.png"),
+      imageAlt: "Hackathon badge",
+      footerLink: []
+    },
+    {
+      title: "Paris AI Hackathon, 1st place (Feb 2026)",
+      subtitle:
+        "Shipped a functional AI voice agent in 48 hours, from needs analysis and user stories to a working prototype.",
+      image: require("./assets/images/badgeHackathonParisAI.png"),
+      imageAlt: "Hackathon badge",
+      footerLink: []
+    },
+    {
+      title: "CSRD Fundamentals (2025)",
+      subtitle:
+        "Certification on the Corporate Sustainability Reporting Directive and ESRS.",
+      image: require("./assets/images/badgeCSRD.png"),
+      imageAlt: "CSRD badge",
+      footerLink: []
+    },
+    {
+      title: "Six Sigma Yellow Belt",
+      subtitle: "Lean Six Sigma process improvement certification.",
+      image: require("./assets/images/badgeSixSigma.png"),
+      imageAlt: "Six Sigma badge",
+      footerLink: []
+    }
+  ],
+  display: true // Set false to hide this section, defaults to true
+};
+
+// Blogs Section
+
+const blogSection = {
+  title: "Blogs",
+  subtitle: "",
+  displayMediumBlogs: "false",
+  blogs: [],
+  display: false // Set false to hide this section, defaults to true
+};
+
+// Talks Sections
+
+const talkSection = {
+  title: "TALKS",
+  subtitle: "",
+  talks: [],
+  display: false // Set false to hide this section, defaults to true
+};
+
+// Podcast Section
+
+const podcastSection = {
+  title: emoji("Podcast 🎙️"),
+  subtitle: "",
+  podcast: [],
+  display: false // Set false to hide this section, defaults to true
+};
+
+// Resume Section
+const resumeSection = {
+  title: "Resume",
+  subtitle: "Feel free to download my resume",
+  display: false // Set false to hide this section, defaults to true
+};
+
+const contactInfo = {
+  title: emoji("Contact Me ☎️"),
+  subtitle:
+    "Open to data, AI and sustainability roles (CDI or PhD) from September 2027. The best way to reach me is LinkedIn.",
+  number: "",
+  email_address: "" // add your professional address here
+};
+
+// Twitter Section
+
+const twitterDetails = {
+  userName: "",
+  display: false // Set true to display this section, defaults to false
+};
+
+const isHireable = true; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
+
+export {
+  illustration,
+  greeting,
+  socialMediaLinks,
+  splashScreen,
+  skillsSection,
+  educationInfo,
+  techStack,
+  workExperiences,
+  openSource,
+  bigProjects,
+  achievementSection,
+  blogSection,
+  talkSection,
+  podcastSection,
+  contactInfo,
+  twitterDetails,
+  isHireable,
+  resumeSection
+};

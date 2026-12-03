@@ -1,0 +1,449 @@
+/* ============================================================
+   Pixel-art arcade theme ("Manufacturing Heroes" style)
+   Loaded after index.css; uses !important to win over the
+   template's component styles, which load later.
+   ============================================================ */
+
+$ink: #1a1a2e;
+$cream: #fff8e7;
+$cyan: #6fd3f5;
+$pink: #ff6fae;
+$yellow: #ffd23f;
+$green: #8ee05a;
+$red: #e8424f;
+$blue: #3a7bd5;
+$wood: #8a5a33;
+$woodDark: #5c3a1e;
+$woodLight: #b07a48;
+$brick: #c8735a;
+$brickDark: #a95a44;
+$pixel: "Press Start 2P", monospace;
+$body: "VT323", monospace;
+
+@mixin outline($c: $ink) {
+  text-shadow: 3px 0 0 $c, -3px 0 0 $c, 0 3px 0 $c, 0 -3px 0 $c, 3px 3px 0 $c,
+    -3px -3px 0 $c, 3px -3px 0 $c, -3px 3px 0 $c, 5px 5px 0 rgba(0, 0, 0, 0.25);
+}
+
+@mixin pixel-box($bg: #fff) {
+  background: $bg !important;
+  border: 4px solid $ink !important;
+  border-radius: 0 !important;
+  box-shadow: 6px 6px 0 $ink !important;
+}
+
+/* ---------- Page: brick wall inside a wooden arcade frame ---------- */
+html body {
+  font-family: $body !important;
+  font-size: 24px;
+  line-height: 1.25;
+  background-color: $brick;
+  background-image: linear-gradient($brickDark 2px, transparent 2px),
+    linear-gradient(90deg, $brickDark 2px, transparent 2px);
+  background-size: 64px 32px;
+  -webkit-font-smoothing: none;
+  image-rendering: pixelated;
+}
+
+#root {
+  margin: 18px;
+  border: 18px solid $wood;
+  outline: 4px solid $woodDark;
+  box-shadow: inset 0 0 0 4px $woodDark, inset 0 0 0 10px $ink,
+    0 0 0 4px $woodLight;
+  background: rgba(255, 248, 231, 0.94);
+  min-height: calc(100vh - 36px);
+}
+
+#root > div > div {
+  background: transparent;
+}
+
+html body .dark-mode {
+  background: #1d1b33 !important;
+}
+
+/* ---------- Header = game HUD ---------- */
+html body .header {
+  background: $ink !important;
+  border-bottom: 4px solid $cyan;
+}
+html body .header .logo,
+html body .header .logo-name,
+html body .header .grey-color {
+  font-family: $pixel !important;
+  font-size: 18px !important;
+  color: $cyan !important;
+  letter-spacing: 1px;
+}
+html body .header .grey-color {
+  color: $yellow !important;
+}
+html body .header li a {
+  font-family: $pixel !important;
+  font-size: 11px !important;
+  color: $yellow !important;
+  background: transparent !important;
+}
+html body .header li a:hover {
+  color: $ink !important;
+  background: $yellow !important;
+}
+html body .header .menu {
+  background: $ink !important;
+}
+
+/* ---------- Headings: chunky outlined pixel titles ---------- */
+html body h1,
+html body .skills-heading,
+html body .education-heading,
+html body .experience-heading,
+html body .project-title,
+html body .heading,
+html body .prof-title,
+html body .greeting-text,
+html body .achievement-heading,
+html body .contact-title {
+  font-family: $pixel !important;
+  font-weight: 400 !important;
+  line-height: 1.4 !important;
+  letter-spacing: 1px;
+  @include outline;
+}
+html body .greeting-text {
+  font-size: 44px !important;
+  color: $pink !important;
+}
+html body .skills-heading {
+  color: $cyan !important;
+  font-size: 38px !important;
+}
+html body .education-heading {
+  color: $green !important;
+}
+html body .experience-heading {
+  color: $yellow !important;
+}
+html body .project-title,
+html body .prof-title {
+  color: $cyan !important;
+}
+html body .achievement-heading,
+html body .heading {
+  color: $pink !important;
+}
+html body .contact-title {
+  color: $green !important;
+}
+html body .education-heading,
+html body .experience-heading,
+html body .project-title,
+html body .achievement-heading,
+html body .heading,
+html body .prof-title {
+  font-size: 34px !important;
+}
+
+/* Sub-titles look like status lines */
+html body .subTitle,
+html body p,
+html body li {
+  font-family: $body !important;
+  font-size: 23px !important;
+  line-height: 1.2 !important;
+  color: #3b3552;
+}
+html body .skills-text-subtitle,
+html body .project-subtitle,
+html body .achievement-subtitle,
+html body .contact-subtitle,
+html body .skills-text-div > p:first-of-type {
+  font-family: $pixel !important;
+  font-size: 12px !important;
+  line-height: 1.8 !important;
+  color: $blue !important;
+  text-transform: uppercase;
+}
+html body .dark-mode .subTitle,
+html body .dark-mode p,
+html body .dark-mode li {
+  color: #e9e4ff !important;
+}
+
+/* ---------- Greeting: HUD + speech bubble + arcade screen ---------- */
+.arcade-hud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-bottom: 18px;
+  font-family: $pixel;
+  font-size: 11px;
+  line-height: 1.6;
+  span {
+    @include outline;
+    text-shadow: 2px 2px 0 $ink, -1px -1px 0 $ink, 1px -1px 0 $ink,
+      -1px 1px 0 $ink;
+  }
+  .hud-cyan {
+    color: $cyan;
+  }
+  .hud-green {
+    color: $green;
+  }
+  .hud-yellow {
+    color: $yellow;
+  }
+  .hud-hearts {
+    color: $red;
+  }
+}
+
+html body .greeting-text-p {
+  position: relative;
+  @include pixel-box(#fff);
+  padding: 18px 22px !important;
+  margin-top: 10px !important;
+  color: $ink !important;
+}
+html body .greeting-text-p::after {
+  content: "";
+  position: absolute;
+  left: 40px;
+  bottom: -22px;
+  border-left: 18px solid transparent;
+  border-right: 18px solid transparent;
+  border-top: 18px solid $ink;
+}
+html body .dark-mode .greeting-text-p {
+  background: #2c2850 !important;
+}
+
+.arcade-screen {
+  padding: 14px;
+  background: $woodDark;
+  border: 4px solid $ink;
+  box-shadow: 8px 8px 0 $ink, inset 0 0 0 4px $woodLight;
+  img {
+    display: block;
+    width: 100%;
+    border: 4px solid $ink;
+    image-rendering: auto;
+  }
+}
+html body .greeting-image-div {
+  align-self: center;
+}
+
+/* ---------- Buttons: arcade push-buttons ---------- */
+html body .main-button {
+  font-family: $pixel !important;
+  font-size: 12px !important;
+  text-transform: uppercase;
+  color: #fff !important;
+  background: $red !important;
+  border: 4px solid $ink !important;
+  border-radius: 0 !important;
+  box-shadow: 0 6px 0 $ink !important;
+  padding: 16px 22px !important;
+  transition: transform 0.05s, box-shadow 0.05s !important;
+}
+html body .main-button:hover {
+  background: $pink !important;
+  color: #fff !important;
+  transform: translateY(2px);
+  box-shadow: 0 4px 0 $ink !important;
+}
+html body .main-button:active {
+  transform: translateY(6px);
+  box-shadow: 0 0 0 $ink !important;
+}
+html body .project-tag,
+html body .experience-card .project-tag {
+  font-family: $pixel !important;
+  font-size: 10px !important;
+  border-radius: 0 !important;
+  border: 3px solid $ink !important;
+  background: $green !important;
+  color: $ink !important;
+  box-shadow: 0 4px 0 $ink;
+}
+
+/* Social icons as round arcade buttons */
+html body .social-media-div a i,
+html body .social-media-div .fab,
+html body .social-media-div .fas {
+  border: 4px solid $ink !important;
+  box-shadow: 0 5px 0 $ink;
+}
+
+/* ---------- Skills icons ---------- */
+html body .software-skill-inline {
+  font-family: $pixel !important;
+  color: $ink !important;
+}
+html body .software-skill-inline > i {
+  color: $blue !important;
+}
+html body .software-skill-inline > p {
+  font-family: $pixel !important;
+  font-size: 9px !important;
+}
+html body .skills-text {
+  @include pixel-box(#fff);
+  padding: 10px 14px !important;
+  margin: 10px 0 !important;
+}
+
+/* ---------- Cards as retro OS windows ---------- */
+html body .education-card-right,
+html body .experience-card,
+html body .experience-card-dark,
+html body .project-card,
+html body .project-card-light,
+html body .project-card-dark,
+html body .certificate-card,
+html body .repo-card-div,
+html body .card-dark,
+html body .card-light {
+  position: relative;
+  @include pixel-box(#fff);
+  border-top-width: 26px !important;
+  border-top-color: $blue !important;
+}
+html body .education-card-right::before,
+html body .experience-card::before,
+html body .experience-card-dark::before,
+html body .project-card::before,
+html body .certificate-card::before,
+html body .repo-card-div::before {
+  content: "_ ▢ ✕";
+  position: absolute;
+  top: -22px;
+  right: 8px;
+  font-family: $pixel;
+  font-size: 10px;
+  color: #fff;
+  letter-spacing: 4px;
+}
+html body .dark-mode .education-card-right,
+html body .experience-card-dark,
+html body .project-card-dark,
+html body .dark-mode .certificate-card,
+html body .card-dark {
+  background: #2c2850 !important;
+}
+html body .education-card-right {
+  padding: 16px 20px !important;
+}
+html body .education-text-school,
+html body .experience-text-role,
+html body .card-title,
+html body .repo-name {
+  font-family: $pixel !important;
+  font-size: 14px !important;
+  line-height: 1.6 !important;
+  color: $ink !important;
+}
+html body .dark-mode .education-text-school,
+html body .experience-card-dark .experience-text-role,
+html body .dark-mode .card-title {
+  color: $yellow !important;
+}
+html body .education-text-subHeader,
+html body .education-text-duration,
+html body .experience-text-date {
+  font-family: $body !important;
+  font-size: 22px !important;
+  color: $blue !important;
+}
+html body .education-card-border {
+  border: none !important;
+  border-bottom: 4px dashed rgba(26, 26, 46, 0.25) !important;
+}
+
+/* Experience banner = arcade marquee */
+html body .experience-banner {
+  border-radius: 0 !important;
+  background: $ink !important;
+  border-bottom: 4px solid $ink;
+}
+html body .experience-blurred_div {
+  display: none !important;
+}
+html body .experience-text-company {
+  font-family: $pixel !important;
+  font-size: 14px !important;
+  color: $yellow !important;
+}
+html body .experience-roundedimg {
+  border: 4px solid $ink !important;
+  border-radius: 0 !important;
+  image-rendering: pixelated;
+}
+
+/* Project and achievement images */
+html body .project-image img,
+html body .card-image {
+  image-rendering: pixelated;
+  max-height: 150px;
+  object-fit: contain;
+}
+html body .certificate-image-div {
+  border-bottom: 4px dashed rgba(26, 26, 46, 0.25);
+}
+
+/* ---------- Footer: "insert coin" ---------- */
+html body .footer-text {
+  font-family: $pixel !important;
+  font-size: 10px !important;
+  line-height: 2 !important;
+  color: $ink !important;
+}
+html body .dark-mode .footer-text {
+  color: $yellow !important;
+}
+
+/* Scroll-to-top as a big arcade button */
+html body #topButton {
+  background: $yellow !important;
+  color: $ink !important;
+  border: 4px solid $ink !important;
+  border-radius: 50% !important;
+  box-shadow: 0 6px 0 $ink !important;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 768px) {
+  #root {
+    margin: 6px;
+    border-width: 10px;
+  }
+  html body .greeting-text {
+    font-size: 26px !important;
+  }
+  html body .skills-heading,
+  html body .education-heading,
+  html body .experience-heading,
+  html body .project-title,
+  html body .achievement-heading,
+  html body .heading {
+    font-size: 22px !important;
+  }
+  html body .header .logo-name {
+    font-size: 12px !important;
+  }
+  .arcade-hud {
+    font-size: 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html body .main-button {
+    transition: none !important;
+  }
+}
+
+html body .skills-image-div {
+  align-self: center;
+  padding: 0 30px;
+}
