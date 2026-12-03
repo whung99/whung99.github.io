@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/static/css/main.5584c935.css",
-    "main.js": "/static/js/main.3b85726f.js",
+    "main.js": "/static/js/main.5f8144aa.js",
     "static/css/64.187fa0b6.chunk.css": "/static/css/64.187fa0b6.chunk.css",
     "static/js/64.56dc6704.chunk.js": "/static/js/64.56dc6704.chunk.js",
     "static/css/769.b3cbb36b.chunk.css": "/static/css/769.b3cbb36b.chunk.css",
     "static/js/769.bda0d7b7.chunk.js": "/static/js/769.bda0d7b7.chunk.js",
     "static/media/heroArcade.jpg": "/static/media/heroArcade.44f9475ae4f6d8c297cc.jpg",
+    "static/media/skillsCleanEnergy.jpg": "/static/media/skillsCleanEnergy.c83b4f7e5de399686767.jpg",
     "static/media/Montserrat-Regular.ttf": "/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
     "static/media/Agustina.woff": "/static/media/Agustina.eb0c59dda4cc308cba96.woff",
-    "static/media/skillsCO2.jpg": "/static/media/skillsCO2.71fdcf796bbf59a91640.jpg",
     "static/media/contactMailDark.svg": "/static/media/contactMailDark.1db650d351729a0f17b4e3104e6a7b7a.svg",
     "static/media/vt323-latin-400-normal.woff2": "/static/media/vt323-latin-400-normal.4afb1416bbf2b336e10e.woff2",
     "static/media/vt323-latin-ext-400-normal.woff2": "/static/media/vt323-latin-ext-400-normal.058b21bcc66e7c8b9368.woff2",
@@ -32,7 +32,7 @@
     "index.html": "/index.html",
     "static/media/talksCardBack.svg": "/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
     "main.5584c935.css.map": "/static/css/main.5584c935.css.map",
-    "main.3b85726f.js.map": "/static/js/main.3b85726f.js.map",
+    "main.5f8144aa.js.map": "/static/js/main.5f8144aa.js.map",
     "64.187fa0b6.chunk.css.map": "/static/css/64.187fa0b6.chunk.css.map",
     "64.56dc6704.chunk.js.map": "/static/js/64.56dc6704.chunk.js.map",
     "769.b3cbb36b.chunk.css.map": "/static/css/769.b3cbb36b.chunk.css.map",
@@ -40,6 +40,6 @@
   },
   "entrypoints": [
     "static/css/main.5584c935.css",
-    "static/js/main.3b85726f.js"
+    "static/js/main.5f8144aa.js"
   ]
 }
