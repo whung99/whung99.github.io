@@ -1,6 +1,7 @@
 import React from "react";
 import "./SocialMedia.scss";
 import {socialMediaLinks} from "../../portfolio";
+import PixelIcon from "../pixelIcon/PixelIcon";
 
 export default function socialMedia() {
   if (!socialMediaLinks.display) {
@@ -15,7 +16,7 @@ export default function socialMedia() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          <i className="fab fa-github"></i>
+          <PixelIcon name="github" size={26} title="GitHub" />
           <span></span>
         </a>
       ) : null}
@@ -27,7 +28,7 @@ export default function socialMedia() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          <i className="fab fa-linkedin-in"></i>
+          <PixelIcon name="linkedin" size={26} title="LinkedIn" />
           <span></span>
         </a>
       ) : null}
@@ -39,7 +40,7 @@ export default function socialMedia() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          <i className="fas fa-envelope"></i>
+          <PixelIcon name="mail" size={26} title="Email" />
           <span></span>
         </a>
       ) : null}

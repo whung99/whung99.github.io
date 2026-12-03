@@ -1,6 +1,7 @@
 import React from "react";
 import "./SoftwareSkill.scss";
 import {skillsSection} from "../../portfolio";
+import PixelIcon from "../pixelIcon/PixelIcon";
 
 export default function SoftwareSkill() {
   return (
@@ -14,7 +15,7 @@ export default function SoftwareSkill() {
                 className="software-skill-inline"
                 name={skills.skillName}
               >
-                <i className={skills.fontAwesomeClassname}></i>
+                <PixelIcon name={skills.icon} size={40} />
                 <p>{skills.skillName}</p>
               </li>
             );

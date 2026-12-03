@@ -1,5 +1,5 @@
 import React, {useState, useContext} from "react";
-import emoji from "react-easy-emoji";
+import PixelIcon from "../pixelIcon/PixelIcon";
 import StyleContext from "../../contexts/StyleContext";
 import "./ToggleSwitch.scss";
 
@@ -19,7 +19,9 @@ const ToggleSwitch = () => {
         }}
       />
       <span className="slider round">
-        <span className="emoji">{isChecked ? emoji("🌜") : emoji("☀️")}</span>
+        <span className="emoji">
+          <PixelIcon name={isChecked ? "moon" : "sun"} size={18} />
+        </span>
       </span>
     </label>
   );

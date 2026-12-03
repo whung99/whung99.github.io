@@ -4,6 +4,7 @@ import SoftwareSkill from "../../components/softwareSkills/SoftwareSkill";
 import {skillsSection} from "../../portfolio";
 import {Fade} from "react-reveal";
 import StyleContext from "../../contexts/StyleContext";
+import PixelIcon from "../../components/pixelIcon/PixelIcon";
 
 export default function Skills() {
   const {isDark} = useContext(StyleContext);
@@ -18,7 +19,10 @@ export default function Skills() {
             <div className="arcade-screen">
               <img
                 alt="Pixel-art clean energy center with a green data server and AI grid monitor"
-                src={require("../../assets/images/skillsCleanEnergy.jpg")}
+                src={require("../../assets/images/skillsCleanEnergy.webp")}
+                width="1200"
+                height="657"
+                loading="lazy"
               />
             </div>
           </div>
@@ -51,7 +55,8 @@ export default function Skills() {
                         : "subTitle skills-text"
                     }
                   >
-                    {skills}
+                    <PixelIcon name={skills.icon} size={28} />
+                    <span>{skills.text}</span>
                   </p>
                 );
               })}

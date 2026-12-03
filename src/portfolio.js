@@ -2,7 +2,6 @@
 
 // To change portfolio colors globally go to the  _globalColor.scss file
 
-import emoji from "react-easy-emoji";
 import splashAnimation from "./assets/lottie/splashAnimation"; // Rename to your file name for custom animation
 
 // Splash Screen
@@ -22,9 +21,8 @@ const illustration = {
 const greeting = {
   username: "Vivian Hung",
   title: "Hi, I'm Vivian",
-  subTitle: emoji(
-    "Data engineer for sustainability 🌱 I turn messy supplier and ESG data into one reliable dataset, build the pipeline and the dashboard, and explain the result to non-technical teams. Python · SQL · Azure & Databricks · LLMs / RAG. Based in Paris, working in English, French and Mandarin."
-  ),
+  subTitle:
+    "Data engineer for sustainability. I turn messy supplier and ESG data into one reliable dataset, build the pipeline and the dashboard, and explain the result to non-technical teams. Python · SQL · Azure & Databricks · LLMs / RAG. Based in Paris, working in English, French and Mandarin.",
   resumeLink: "", // Set to a link (and add src/containers/greeting/resume.pdf) to show the resume button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
@@ -44,34 +42,38 @@ const skillsSection = {
   title: "What I do",
   subTitle: "DATA ENGINEERING, ANALYTICS AND AI FOR DECARBONISATION",
   skills: [
-    emoji(
-      "⚡ Build end-to-end data pipelines that collect, map and clean heterogeneous supplier data into one comparable dataset"
-    ),
-    emoji(
-      "⚡ Carbon accounting data (GHG Protocol Scope 1–3, CSRD/ESRS): emission factor matching, data quality rules and governance"
-    ),
-    emoji(
-      "⚡ Dashboards and automated reporting in Power BI that business teams can use on their own"
-    ),
-    emoji(
-      "⚡ AI-first prototyping: RAG, multi-agent LLM apps and AI voice agents, shipped fast in hackathons"
-    )
+    {
+      icon: "bolt",
+      text: "Build end-to-end data pipelines that collect, map and clean heterogeneous supplier data into one comparable dataset"
+    },
+    {
+      icon: "leaf",
+      text: "Carbon accounting data (GHG Protocol Scope 1–3, CSRD/ESRS): emission factor matching, data quality rules and governance"
+    },
+    {
+      icon: "chart",
+      text: "Dashboards and automated reporting in Power BI that business teams can use on their own"
+    },
+    {
+      icon: "robot",
+      text: "AI-first prototyping: RAG, multi-agent LLM apps and AI voice agents, shipped fast in hackathons"
+    }
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
 https://fontawesome.com/icons?d=gallery */
 
   softwareSkills: [
-    {skillName: "Python", fontAwesomeClassname: "fab fa-python"},
-    {skillName: "SQL", fontAwesomeClassname: "fas fa-database"},
-    {skillName: "Azure", fontAwesomeClassname: "fab fa-microsoft"},
-    {skillName: "Databricks", fontAwesomeClassname: "fas fa-layer-group"},
-    {skillName: "Power BI", fontAwesomeClassname: "fas fa-chart-bar"},
-    {skillName: "GCP", fontAwesomeClassname: "fab fa-google"},
-    {skillName: "Airflow", fontAwesomeClassname: "fas fa-wind"},
-    {skillName: "LLMs / RAG", fontAwesomeClassname: "fas fa-robot"},
-    {skillName: "Git", fontAwesomeClassname: "fab fa-git-alt"},
-    {skillName: "Carbon accounting", fontAwesomeClassname: "fas fa-leaf"}
+    {skillName: "Python", icon: "code"},
+    {skillName: "SQL", icon: "database"},
+    {skillName: "Azure", icon: "cloud"},
+    {skillName: "Databricks", icon: "layers"},
+    {skillName: "Power BI", icon: "chart"},
+    {skillName: "GCP", icon: "cloud"},
+    {skillName: "Airflow", icon: "wind"},
+    {skillName: "LLMs / RAG", icon: "robot"},
+    {skillName: "Git", icon: "branch"},
+    {skillName: "Carbon accounting", icon: "leaf"}
   ],
   display: true // Set false to hide this section, defaults to true
 };
@@ -201,7 +203,7 @@ const bigProjects = {
 // Include certificates, talks etc
 
 const achievementSection = {
-  title: emoji("Achievements And Certifications 🏆 "),
+  title: "Achievements & Certifications",
   subtitle: "Hackathon wins and certifications",
 
   achievementsCards: [
@@ -262,7 +264,7 @@ const talkSection = {
 // Podcast Section
 
 const podcastSection = {
-  title: emoji("Podcast 🎙️"),
+  title: "Podcast",
   subtitle: "",
   podcast: [],
   display: false // Set false to hide this section, defaults to true
@@ -276,7 +278,7 @@ const resumeSection = {
 };
 
 const contactInfo = {
-  title: emoji("Contact Me ☎️"),
+  title: "Contact Me",
   subtitle:
     "Open to data, AI and sustainability roles (CDI or PhD) from September 2027. The best way to reach me is LinkedIn.",
   number: "",

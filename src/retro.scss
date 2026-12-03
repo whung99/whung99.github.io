@@ -447,3 +447,166 @@ html body .skills-image-div {
   align-self: center;
   padding: 0 30px;
 }
+
+/* ---------- Pixel icons (replace emoji + Font Awesome) ---------- */
+.pixel-icon {
+  image-rendering: pixelated;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+html body .greeting-text .title-icon {
+  margin-left: 10px;
+  vertical-align: baseline;
+}
+.hud-hearts {
+  display: inline-flex;
+  gap: 2px;
+  vertical-align: middle;
+  text-shadow: none !important;
+}
+
+/* Skill bullets: icon + text */
+html body .skills-text {
+  display: flex !important;
+  align-items: flex-start;
+  gap: 14px;
+}
+html body .skills-text .pixel-icon {
+  margin-top: 2px;
+}
+
+/* Tech stack as an inventory grid of item slots */
+html body .dev-icons {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+  gap: 12px;
+  padding: 0 !important;
+  margin: 18px 0 24px !important;
+  text-align: center;
+}
+html body .software-skill-inline {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 !important;
+  padding: 12px 6px 10px !important;
+  background: #fff;
+  border: 4px solid $ink;
+  box-shadow: inset -4px -4px 0 #d9d2c3, 4px 4px 0 $ink;
+  min-height: 96px;
+}
+html body .software-skill-inline:hover {
+  background: $yellow;
+}
+html body .software-skill-inline > p {
+  margin: 0 !important;
+  font-family: $pixel !important;
+  font-size: 9px !important;
+  line-height: 1.5 !important;
+  color: $ink !important;
+}
+html body .dark-mode .software-skill-inline {
+  background: #2c2850;
+  box-shadow: inset -4px -4px 0 #1d1b33, 4px 4px 0 #000;
+}
+html body .dark-mode .software-skill-inline > p {
+  color: #fff !important;
+}
+
+/* Social links as square arcade buttons with pixel icons */
+html body .social-media-div {
+  display: flex;
+  gap: 14px;
+  margin: 26px 0 8px;
+}
+html body .social-media-div .icon-button {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 52px !important;
+  height: 52px !important;
+  margin: 0 !important;
+  background: $cream !important;
+  border: 4px solid $ink !important;
+  border-radius: 0 !important;
+  box-shadow: 0 6px 0 $ink !important;
+}
+html body .social-media-div .icon-button:hover {
+  background: $yellow !important;
+  transform: translateY(2px);
+  box-shadow: 0 4px 0 $ink !important;
+}
+html body .social-media-div .icon-button span {
+  display: none !important;
+}
+html body .social-media-div .icon-button:focus-visible,
+html body .main-button:focus-visible,
+html body .header li a:focus-visible {
+  outline: 4px solid $cyan !important;
+  outline-offset: 3px;
+}
+
+html body .top-arrow {
+  font-family: $pixel;
+  font-size: 16px;
+}
+html body .footer-text .pixel-icon {
+  margin-right: 6px;
+}
+
+/* ---------- Contrast fixes (WCAG AA, checked with axe) ---------- */
+$textInk: #2d2a40;
+$blueAA: #1f5fb8;
+$redAA: #c42a3b;
+html body .subTitle,
+html body p.subTitle,
+html body li.subTitle,
+html body .skills-text span,
+html body .experience-text-desc,
+html body .education-text-desc {
+  color: $textInk !important;
+}
+html body .education-text-subHeader,
+html body .education-text-duration,
+html body .experience-text-date,
+html body .skills-text-subtitle,
+html body .project-subtitle,
+html body .achievement-subtitle,
+html body .contact-subtitle,
+html body .skills-text-div > p:first-of-type {
+  color: $blueAA !important;
+}
+html body .main-button {
+  background: $redAA !important;
+}
+html body .main-button:hover {
+  background: #a81f30 !important;
+}
+/* dark mode */
+html body .dark-mode .subTitle,
+html body .dark-mode p,
+html body .dark-mode li,
+html body .dark-mode .skills-text span,
+html body .dark-mode-text {
+  color: #f1edff !important;
+}
+html body .dark-mode .skills-text {
+  background: #2c2850 !important;
+}
+html body .dark-mode .education-text-subHeader,
+html body .dark-mode .education-text-duration,
+html body .dark-mode .experience-text-date,
+html body .experience-card-dark .experience-text-date,
+html body .dark-mode .skills-text-subtitle,
+html body .dark-mode .project-subtitle,
+html body .dark-mode .achievement-subtitle,
+html body .dark-mode .contact-subtitle,
+html body .dark-mode .skills-text-div > p:first-of-type {
+  color: $cyan !important;
+}
+
+.arcade-screen img {
+  height: auto;
+}

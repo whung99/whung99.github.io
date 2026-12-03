@@ -1,9 +1,9 @@
 import React, {useContext} from "react";
 import {Fade} from "react-reveal";
-import emoji from "react-easy-emoji";
 import "./Greeting.scss";
 import SocialMedia from "../../components/socialMedia/SocialMedia";
 import Button from "../../components/button/Button";
+import PixelIcon from "../../components/pixelIcon/PixelIcon";
 import {greeting} from "../../portfolio";
 import StyleContext from "../../contexts/StyleContext";
 
@@ -22,8 +22,13 @@ export default function Greeting() {
                 <span className="hud-cyan">PLAYER 1: VIVIAN</span>
                 <span className="hud-green">SUSTAINABILITY MODE: ON</span>
                 <span className="hud-yellow">
-                  LANGUAGES <span className="hud-hearts">♥♥♥</span> EN · FR ·
-                  中文
+                  LANGUAGES{" "}
+                  <span className="hud-hearts">
+                    <PixelIcon name="heart" size={14} />
+                    <PixelIcon name="heart" size={14} />
+                    <PixelIcon name="heart" size={14} />
+                  </span>{" "}
+                  EN · FR · 中文
                 </span>
               </div>
               <h1
@@ -31,7 +36,7 @@ export default function Greeting() {
               >
                 {" "}
                 {greeting.title}{" "}
-                <span className="wave-emoji">{emoji("👋")}</span>
+                <PixelIcon name="star" size={44} className="title-icon" />
               </h1>
               <p
                 className={
@@ -62,7 +67,9 @@ export default function Greeting() {
             <div className="arcade-screen">
               <img
                 alt="Pixel-art arcade scene of a sustainable car assembly line"
-                src={require("../../assets/images/heroArcade.jpg")}
+                src={require("../../assets/images/heroArcade.webp")}
+                width="1200"
+                height="660"
               />
             </div>
           </div>
