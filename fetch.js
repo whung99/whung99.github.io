@@ -38,9 +38,6 @@ if (USE_GITHUB_DATA === "true") {
               name
               description
               forkCount
-              stargazers {
-                totalCount
-              }
               url
               id
               diskUsage
@@ -79,6 +76,26 @@ if (USE_GITHUB_DATA === "true") {
       data += d;
     });
     res.on("end", () => {
+      // Drop pinned repos the Actions token could not read (null nodes),
+      // so the Projects section never crashes on them.
+      try {
+        const json = JSON.parse(data);
+        const pinned =
+          json.data && json.data.user && json.data.user.pinnedItems;
+        if (pinned) {
+          pinned.edges = pinned.edges
+            .filter(e => e && e.node)
+            .map(e => {
+              e.node.stargazers = e.node.stargazers || {totalCount: 0};
+              return e;
+            });
+          pinned.totalCount = pinned.edges.length;
+        }
+        delete json.errors;
+        data = JSON.stringify(json);
+      } catch (e) {
+        console.log("Could not clean profile.json:", e.message);
+      }
       fs.writeFile("./public/profile.json", data, function (err) {
         if (err) return console.log(err);
         console.log("saved file to public/profile.json");
