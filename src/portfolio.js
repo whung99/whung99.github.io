@@ -184,6 +184,13 @@ const bigProjects = {
       ]
     },
     {
+      image: require("./assets/images/projElderly.png"),
+      projectName: "Elderly",
+      projectDesc:
+        "AI phone companion for seniors, built as a team in 48 hours. 1st place at the {Tech: Europe} Paris AI Hackathon (Feb 2026). I worked on needs analysis and user stories through to the working voice-agent prototype.",
+      footerLink: [{name: "Visit elderly.cc", url: "https://elderly.cc/"}]
+    },
+    {
       image: require("./assets/images/projStamp.png"),
       projectName: "Stamp Larry",
       projectDesc:
@@ -216,12 +223,12 @@ const achievementSection = {
       footerLink: []
     },
     {
-      title: "Paris AI Hackathon, 1st place (Feb 2026)",
+      title: "{Tech: Europe} Paris AI Hackathon, 1st place (Feb 2026)",
       subtitle:
-        "Shipped a functional AI voice agent in 48 hours, from needs analysis and user stories to a working prototype.",
+        "Elderly, an AI phone companion for seniors, shipped with a team in 48 hours: from needs analysis and user stories to a working AI voice agent prototype.",
       image: require("./assets/images/badgeHackathonParisAI.png"),
       imageAlt: "Hackathon badge",
-      footerLink: []
+      footerLink: [{name: "elderly.cc", url: "https://elderly.cc/"}]
     },
     {
       title: "CSRD Fundamentals (2025)",
