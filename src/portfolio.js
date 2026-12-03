@@ -39,7 +39,7 @@ const socialMediaLinks = {
 // Skills Section
 
 const skillsSection = {
-  title: "What I do",
+  title: "LV 1 · What I Do",
   subTitle: "DATA ENGINEERING, ANALYTICS AND AI FOR DECARBONISATION",
   skills: [
     {
@@ -171,8 +171,8 @@ const openSource = {
 // Some big projects you have worked on
 
 const bigProjects = {
-  title: "Projects",
-  subtitle: "AI AND DATA PROJECTS I HAVE BUILT",
+  title: "LV 4 · Projects",
+  subtitle: "AI and data projects I have built",
   projects: [
     {
       image: require("./assets/images/projEssAI.png"),
@@ -203,7 +203,7 @@ const bigProjects = {
 // Include certificates, talks etc
 
 const achievementSection = {
-  title: "Achievements & Certifications",
+  title: "LV 6 · Achievements",
   subtitle: "Hackathon wins and certifications",
 
   achievementsCards: [
@@ -278,7 +278,7 @@ const resumeSection = {
 };
 
 const contactInfo = {
-  title: "Contact Me",
+  title: "Continue? · Contact Me",
   subtitle:
     "Open to data, AI and sustainability roles (CDI or PhD) from September 2027. The best way to reach me is LinkedIn.",
   number: "",

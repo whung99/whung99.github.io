@@ -615,3 +615,103 @@ html body .contact-title-div {
   max-width: 900px;
   width: 100%;
 }
+
+/* ---------- HIG pass: minimum sizes, targets, motion, alignment ---------- */
+/* Desktop minimum text is 10 pt (about 13.3 px): no pixel text below 13 px. */
+html body .header li a {
+  font-size: 13px !important;
+  padding: 14px 12px !important;
+}
+.arcade-hud {
+  font-size: 13px;
+}
+html body .main-button {
+  font-size: 14px !important;
+}
+html body .skills-text-subtitle,
+html body .project-subtitle,
+html body .achievement-subtitle,
+html body .contact-subtitle,
+html body .skills-text-div > p:first-of-type,
+html body .footer-text,
+html body .project-tag,
+html body .experience-card .project-tag {
+  font-size: 13px !important;
+}
+html body .dev-icons {
+  grid-template-columns: repeat(auto-fill, minmax(128px, 1fr));
+}
+html body .software-skill-inline > p {
+  font-size: 13px !important;
+}
+html body .education-text-school,
+html body .experience-text-role,
+html body .card-title,
+html body .repo-name,
+html body .experience-text-company {
+  font-size: 15px !important;
+}
+/* Comfortable hit regions (desktop minimum 28 x 28 pt) */
+html body .header .logo {
+  display: inline-block;
+  padding: 10px 0;
+}
+html body .footer-text a {
+  display: inline-block;
+  padding: 8px 4px;
+}
+html body .switch {
+  min-width: 52px;
+  min-height: 28px;
+}
+/* Long text reads better left-aligned */
+html body .experience-text-details,
+html body .experience-text-desc,
+html body .experience-text-details li,
+html body .certificate-card .card-subtitle,
+html body .project-card .project-detail p {
+  text-align: left !important;
+}
+html body .experience-text-role,
+html body .experience-text-date {
+  text-align: left !important;
+}
+
+@media (max-width: 768px) {
+  .arcade-hud {
+    font-size: 11px;
+  }
+  html body .software-skill-inline > p {
+    font-size: 11px !important;
+  }
+  html body .dev-icons {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  }
+}
+
+/* Reduce Motion: no slide/fade-in, no smooth scroll */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  html body .react-reveal,
+  html body [class*="react-reveal"] {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  html body .social-media-div .icon-button,
+  html body .software-skill-inline {
+    transition: none !important;
+  }
+}
+
+html body .dev-icons {
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+}
+html body .software-skill-inline > p {
+  overflow-wrap: anywhere;
+}
+html body .skills-heading {
+  font-size: 30px !important;
+}
