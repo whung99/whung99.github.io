@@ -1,16 +1,13 @@
 # whung99.github.io
 
-Personal portfolio of **Wei-Ling (Vivian) Hung**, data engineer for sustainability in Paris. Pixel-art arcade theme.
+Personal site of **Wei-Ling (Vivian) Hung**, data engineer for sustainability in Paris.
 
-**Live site:** https://whung99.github.io
+**Live:** https://whung99.github.io
 
-## Run locally
-```bash
-npm ci
-npm start        # http://localhost:3000
-```
+The site is a small isometric town drawn in SVG: every marked building is a job, degree or project. Hover or tap a building for details, drag to pan, scroll or pinch to zoom, or open the list view for the same content as plain text.
 
-Content lives in `src/portfolio.js` and the arcade theme lives in `src/retro.scss`. Every push to `main` is built by GitHub Actions and deployed to the `gh-pages` branch.
+- `site/data.js`: all content (edit this to update the site)
+- `site/town.js`: the isometric drawing, pan/zoom and cards (no libraries)
+- `site/style.css`: light and dark themes
 
-## Credits
-Built on [developerFolio](https://github.com/saadpasta/developerFolio) by Saad Pasta (MIT licence, see `LICENSE`).
+No build step: every push to `main` publishes `site/` to the `gh-pages` branch.

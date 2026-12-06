@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vivian Hung · Data & AI for Sustainability</title>
+  <meta name="description" content="Wei-Ling (Vivian) Hung, data engineer for sustainability in Paris. Explore my work, studies and projects as a little town." />
+  <meta property="og:title" content="Vivian Hung · Data & AI for Sustainability" />
+  <meta property="og:description" content="Supplier and ESG data pipelines, carbon accounting, Power BI, LLMs and RAG. Every building is a job, degree or project." />
+  <meta property="og:url" content="https://whung99.github.io/" />
+  <meta name="theme-color" content="#f6f6f3" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <svg id="town" role="group" aria-label="Isometric town map. Each highlighted building is a job, degree or project. Use the list for the same content as text." preserveAspectRatio="xMidYMid meet"></svg>
+
+  <aside class="panel" aria-label="About Vivian">
+    <p class="eyebrow">Vivian's corner of the internet</p>
+    <h1>Wei-Ling (Vivian) Hung</h1>
+    <p class="lede">Data engineer for sustainability in Paris. I turn messy supplier and ESG data into one reliable dataset, build the pipeline and the dashboard, and explain the result to non-technical teams.</p>
+    <p class="hint">Hover or tap a marked building to explore. Drag to move around.</p>
+    <div class="panel-actions">
+      <button id="toggle-list" aria-expanded="false" aria-controls="list">Show everything as a list</button>
+      <a href="https://www.linkedin.com/in/weilinghung/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com/whung99" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+    <nav id="list" aria-label="Places in the town"></nav>
+  </aside>
+
+  <div id="card" class="card" role="dialog" aria-live="polite" hidden></div>
+
+  <div class="dock" role="toolbar" aria-label="Map controls">
+    <button id="zout" aria-label="Zoom out">−</button>
+    <button id="zreset" aria-label="Reset view">⌂</button>
+    <button id="zin" aria-label="Zoom in">+</button>
+  </div>
+
+  <noscript><p class="noscript">This map needs JavaScript. Find me on <a href="https://www.linkedin.com/in/weilinghung/">LinkedIn</a>.</p></noscript>
+  <script src="data.js"></script>
+  <script src="town.js"></script>
+</body>
+</html>
