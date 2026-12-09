@@ -64,3 +64,5 @@ body {
 @media (min-width: 580px) { .site-footer p { white-space: nowrap; } }
 .site-footer a { display: inline; }
 .site-footer a { text-decoration: underline; text-underline-offset: 2px; }
+/* White line icons */
+.icon-box ion-icon, .contact-card ion-icon, .project-item-icon-box ion-icon, .social-link ion-icon, .info_more-btn ion-icon, .select-icon ion-icon { color: var(--white-1); }
