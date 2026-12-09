@@ -1,0 +1,29 @@
+/* Additions on top of the vCard template (MIT, codewithsadee) */
+.highlights { margin-top: 30px; }
+.highlight-list { display: grid; gap: 15px; }
+.highlight-item { padding: 18px 20px; }
+.highlight-num { color: var(--orange-yellow-crayola); font-size: var(--fs-1); font-weight: var(--fw-600); line-height: 1.2; }
+.highlight-text { color: var(--light-gray); font-size: var(--fs-6); margin-top: 4px; }
+.chip-group-title { color: var(--white-2); margin-bottom: 10px; }
+.chip-group-title:not(:first-child) { margin-top: 18px; }
+.chip-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip-list li { background: var(--onyx); color: var(--light-gray); border: 1px solid var(--jet); border-radius: 999px; padding: 5px 12px; font-size: var(--fs-7); }
+.project-role { color: var(--light-gray-70); font-size: var(--fs-8); margin-left: 10px; margin-top: 4px; }
+.project-category { color: var(--light-gray); }
+.contact-cards { display: grid; gap: 15px; margin-top: 25px; }
+.contact-card { display: flex; align-items: center; gap: 16px; padding: 20px; color: var(--light-gray); transition: var(--transition-1); }
+.contact-card ion-icon { font-size: 28px; color: var(--orange-yellow-crayola); }
+.contact-card strong { display: block; color: var(--white-2); font-weight: var(--fw-500); }
+.contact-card:hover, .contact-card:focus-visible { background: var(--bg-gradient-yellow-1); }
+.site-footer { width: 100%; text-align: center; color: var(--light-gray-70); font-size: var(--fs-8); padding: 10px 15px 90px; }
+.site-footer a { color: var(--orange-yellow-crayola); }
+:focus-visible { outline: 2px solid var(--orange-yellow-crayola); outline-offset: 2px; }
+@media (min-width: 580px) {
+  .highlight-list { grid-template-columns: repeat(3, 1fr); }
+  .contact-cards { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 1250px) { .site-footer { padding-bottom: 20px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+/* Inline Ionicons 5.5.2 SVGs (MIT) instead of the web component */
+ion-icon { display: inline-block; width: 1em; height: 1em; flex-shrink: 0; }
+ion-icon svg { display: block; width: 100%; height: 100%; fill: currentColor; }
