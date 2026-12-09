@@ -27,3 +27,39 @@
 /* Inline Ionicons 5.5.2 SVGs (MIT) instead of the web component */
 ion-icon { display: inline-block; width: 1em; height: 1em; flex-shrink: 0; }
 ion-icon svg { display: block; width: 100%; height: 100%; fill: currentColor; }
+
+/* Starry-night navy theme (overrides template colours) */
+:root {
+  --bg-gradient-onyx: linear-gradient(to bottom right, hsl(224, 45%, 26%) 3%, hsl(226, 50%, 17%) 97%);
+  --bg-gradient-jet: linear-gradient(to bottom right, hsla(224, 50%, 24%, 0.35) 0%, hsla(226, 55%, 12%, 0) 100%), hsl(226, 52%, 14%);
+  --bg-gradient-yellow-2: linear-gradient(135deg, hsla(45, 100%, 71%, 0.25) 0%, hsla(35, 100%, 68%, 0) 59.86%), hsl(226, 52%, 14%);
+  --border-gradient-onyx: linear-gradient(to bottom right, hsl(222, 40%, 32%) 0%, hsla(222, 40%, 32%, 0) 50%);
+  --jet: hsl(224, 40%, 26%);
+  --onyx: hsl(225, 45%, 19%);
+  --eerie-black-1: hsl(226, 52%, 14%);
+  --eerie-black-2: hsl(226, 55%, 12%);
+  --smoky-black: hsl(228, 62%, 7%);
+  --light-gray: hsl(0, 0%, 100%);
+  --light-gray-70: hsla(220, 40%, 92%, 0.82);
+}
+body {
+  background-color: var(--smoky-black);
+  background-image:
+    radial-gradient(1px 1px at 12% 18%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 78% 9%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 33% 72%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 91% 64%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 55% 38%, hsla(0,0%,100%,.7) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 6% 88%, hsla(0,0%,100%,.8) 50%, transparent 51%),
+    radial-gradient(1px 1px at 67% 92%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 24% 46%, hsla(0,0%,100%,.6) 50%, transparent 51%),
+    radial-gradient(ellipse 70% 40% at 70% 15%, hsla(230, 60%, 40%, 0.35), transparent 70%),
+    radial-gradient(ellipse 60% 35% at 15% 85%, hsla(260, 50%, 35%, 0.25), transparent 70%);
+  background-size: 420px 420px, 420px 420px, 420px 420px, 420px 420px, 420px 420px, 420px 420px, 420px 420px, 420px 420px, 100% 100%, 100% 100%;
+  background-attachment: fixed;
+}
+.timeline-text, .service-item-text, .about-text, .project-category, .highlight-text, .chip-list li, .contact-info address, .contact-info time { color: var(--white-1); }
+.navbar { background: hsla(225, 45%, 19%, 0.8); }
+.select-item button:hover { --eerie-black-2: hsl(224, 42%, 24%); }
+@media (min-width: 580px) { .site-footer p { white-space: nowrap; } }
+.site-footer a { display: inline; }
