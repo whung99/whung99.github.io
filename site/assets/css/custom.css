@@ -63,3 +63,4 @@ body {
 .select-item button:hover { --eerie-black-2: hsl(224, 42%, 24%); }
 @media (min-width: 580px) { .site-footer p { white-space: nowrap; } }
 .site-footer a { display: inline; }
+.site-footer a { text-decoration: underline; text-underline-offset: 2px; }
