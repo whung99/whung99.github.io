@@ -66,3 +66,4 @@ body {
 .site-footer a { text-decoration: underline; text-underline-offset: 2px; }
 /* White line icons */
 .icon-box ion-icon, .contact-card ion-icon, .project-item-icon-box ion-icon, .social-link ion-icon, .info_more-btn ion-icon, .select-icon ion-icon { color: var(--white-1); }
+.avatar-box img { height: auto; aspect-ratio: 1; object-fit: contain; }
